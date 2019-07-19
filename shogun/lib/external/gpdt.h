@@ -70,6 +70,7 @@
 #include <shogun/lib/config.h>
 #ifdef USE_GPL_SHOGUN
 #include <shogun/kernel/Kernel.h>
+#include <shogun/kernel/CachedKernel.h>
 
 #ifndef DOXYGEN_SHOULD_SKIP_THIS
 
